@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>FREEMASON AFRICA</title>
+<style>
+:root{--gold:#d8b45a;--gold2:#f4df9a;--bg:#090909;--panel:#151515;--muted:#b8b2a2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f3e8;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{position:sticky;top:0;background:#090909ee;border-bottom:1px solid #806a36;z-index:2}
+nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold2)}nav a{color:#eee;text-decoration:none;margin-left:16px;font-size:14px}
+.hero{max-width:1100px;margin:auto;padding:90px 20px 75px;text-align:center;background:radial-gradient(ellipse at center,#47371955,transparent 65%)}
+.kicker{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(38px,8vw,76px);line-height:1.05;margin:18px 0;color:var(--gold2)}
+.hero p{max-width:700px;margin:20px auto;color:#ddd;font-size:18px}
+.btn{display:inline-block;padding:13px 22px;border-radius:5px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a;text-decoration:none;font-weight:bold;margin:8px}
+.btn.alt{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
+.wrap{max-width:1100px;margin:auto;padding:55px 20px}
+h2{color:var(--gold2);font-size:30px;margin:0 0 12px}.lead{color:var(--muted);max-width:750px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:25px}
+.card{background:linear-gradient(145deg,#1b1b1b,#101010);border:1px solid #5f4c27;border-radius:12px;padding:22px}
+.card h3{color:var(--gold);margin-top:0}
+.price{font-size:38px;font-weight:900;color:var(--gold2)}
+label{display:block;margin:12px 0 5px;color:var(--gold2)}input,select,textarea{width:100%;padding:13px;background:#090909;border:1px solid #66552f;border-radius:6px;color:white;font-size:16px}
+button{cursor:pointer;border:0}
+.note{border-left:3px solid var(--gold);padding:12px 16px;background:#17140e;color:#ddd;margin-top:20px}
+footer{border-top:1px solid #5f4c27;text-align:center;padding:30px 20px;color:#aaa;font-size:13px}
+.lang{background:#171717;color:var(--gold2);border:1px solid #6c572c;border-radius:5px;padding:8px}
+@media(max-width:650px){nav{flex-wrap:wrap}nav .links{width:100%;display:flex;justify-content:space-between}nav a{margin:0;font-size:12px}.hero{padding-top:60px}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">✦ FREEMASON AFRICA</div><div class="links"><a href="#about">Kuhusu</a><a href="#learn">Elimu</a><a href="#join">Kujiunga</a></div><select class="lang" aria-label="Language" onchange="setLang(this.value)"><option value="sw">Kiswahili</option><option value="en">English</option><option value="fr">Français</option></select></nav></header>
+<main>
+<section class="hero"><div class="kicker">ELIMU • HISTORIA • JAMII</div><h1>FREEMASON<br>AFRICA</h1><p id="heroText">Jukwaa huru la kujifunza historia, alama, falsafa na mijadala kuhusu Freemasonry barani Afrika.</p><a class="btn" href="#learn" id="learnBtn">Gundua zaidi</a><a class="btn alt" href="#join" id="joinBtn">Wasiliana nasi</a></section>
+<section class="wrap" id="about"><h2 id="aboutTitle">Karibu FREEMASON AFRICA</h2><p class="lead" id="aboutText">Tunatoa taarifa na maudhui ya kielimu kuhusu historia na misingi ya Freemasonry. Jukwaa hili ni huru na si Grand Lodge wala mamlaka rasmi ya Masonic; halitoi uanachama rasmi au vyeti rasmi vya Freemasonry.</p>
+<div class="grid"><article class="card"><h3 id="c1t">Historia</h3><p id="c1">Jifunze kuhusu chimbuko, maendeleo na historia ya Freemasonry.</p></article><article class="card"><h3 id="c2t">Alama na ishara</h3><p id="c2">Chunguza maana za alama katika muktadha wa kihistoria na kielimu.</p></article><article class="card"><h3 id="c3t">Mijadala ya jamii</h3><p id="c3">Shiriki mazungumzo yenye heshima na kujifunza kutoka kwa wengine.</p></article></div></section>
+<section class="wrap" id="learn"><h2 id="learnTitle">Maktaba ya elimu</h2><p class="lead" id="learnText">Sehemu hii itatumika kuchapisha makala, habari na matangazo ya jukwaa. Maudhui yataongezwa kadri tovuti inavyoendelezwa.</p><div class="grid"><article class="card"><h3>01 — Utangulizi</h3><p>Utangulizi wa historia na istilahi muhimu.</p></article><article class="card"><h3>02 — Alama</h3><p>Ufafanuzi wa alama kwa mtazamo wa elimu na historia.</p></article><article class="card"><h3>03 — Maswali ya kawaida</h3><p>Majibu ya maswali ya msingi kuhusu mada hii.</p></article></div></section>
+<section class="wrap" id="join"><h2 id="joinTitle">Wasiliana / Jiunge na jamii</h2><p class="lead" id="joinText">Tuma ujumbe wa maulizo. Usitume malipo kabla ya kuthibitisha huduma, mpokeaji na masharti kwa njia huru.</p>
+<div class="grid"><div class="card"><h3>Maelezo ya ada iliyopendekezwa</h3><div class="price">TSh 200,000</div><p>Hii ni ada inayopendekezwa kwa huduma za jukwaa pekee, si ada ya kujiunga na Freemasonry rasmi.</p><div class="note">Malipo hayajaunganishwa na mfumo huu. Uthibitisho wa mpokeaji na huduma unahitajika kabla ya kutuma fedha.</div></div>
+<div class="card"><h3>Fomu ya maulizo</h3><form onsubmit="sendMsg(event)"><label for="name">Jina</label><input id="name" required><label for="country">Nchi</label><input id="country" required><label for="contact">Simu au WhatsApp</label><input id="contact" required><label for="message">Ujumbe</label><textarea id="message" rows="3" required></textarea><button class="btn" type="submit">Tuma kupitia WhatsApp</button></form><p class="note">Fomu hii hufungua WhatsApp kwenye kifaa chako; haijahifadhi taarifa kwenye database.</p></div></div></section>
+</main><footer>© 2026 FREEMASON AFRICA • Jukwaa huru la taarifa na elimu. Si mamlaka rasmi ya Freemasonry.</footer>
+<script>
+const copy={
+sw:{hero:"Jukwaa huru la kujifunza historia, alama, falsafa na mijadala kuhusu Freemasonry barani Afrika.",learn:"Gundua zaidi",join:"Wasiliana nasi",about:"Karibu FREEMASON AFRICA",aboutText:"Tunatoa taarifa na maudhui ya kielimu kuhusu historia na misingi ya Freemasonry. Jukwaa hili ni huru na si Grand Lodge wala mamlaka rasmi ya Masonic; halitoi uanachama rasmi au vyeti rasmi vya Freemasonry.",learnTitle:"Maktaba ya elimu",learnText:"Sehemu hii itatumika kuchapisha makala, habari na matangazo ya jukwaa.",joinTitle:"Wasiliana / Jiunge na jamii",joinText:"Tuma ujumbe wa maulizo. Usitume malipo kabla ya kuthibitisha huduma, mpokeaji na masharti kwa njia huru."},
+en:{hero:"An independent platform for learning about the history, symbols, philosophy and discussion of Freemasonry in Africa.",learn:"Explore",join:"Contact us",about:"Welcome to FREEMASON AFRICA",aboutText:"We provide educational information about the history and principles of Freemasonry. This independent platform is not a Grand Lodge or official Masonic authority and does not issue official Masonic membership or credentials.",learnTitle:"Learning library",learnText:"This section will publish articles, news and platform announcements.",joinTitle:"Contact / Join the community",joinText:"Send an enquiry. Do not pay until you independently verify the service, recipient and terms."},
+fr:{hero:"Une plateforme indépendante pour découvrir l’histoire, les symboles, la philosophie et les discussions sur la franc-maçonnerie en Afrique.",learn:"Découvrir",join:"Nous contacter",about:"Bienvenue sur FREEMASON AFRICA",aboutText:"Nous proposons des informations éducatives sur l’histoire et les principes de la franc-maçonnerie. Cette plateforme indépendante n’est ni une Grande Loge ni une autorité maçonnique officielle et ne délivre aucune adhésion ou accréditation maçonnique officielle.",learnTitle:"Bibliothèque éducative",learnText:"Cette section publiera des articles, des actualités et des annonces de la plateforme.",joinTitle:"Contact / Rejoindre la communauté",joinText:"Envoyez une demande. N’effectuez aucun paiement avant d’avoir vérifié indépendamment le service, le bénéficiaire et les conditions."}};
+function setLang(l){let d=copy[l];document.getElementById('heroText').textContent=d.hero;document.getElementById('learnBtn').textContent=d.learn;document.getElementById('joinBtn').textContent=d.join;document.getElementById('aboutTitle').textContent=d.about;document.getElementById('aboutText').textContent=d.aboutText;document.getElementById('learnTitle').textContent=d.learnTitle;document.getElementById('learnText').textContent=d.learnText;document.getElementById('joinTitle').textContent=d.joinTitle;document.getElementById('joinText').textContent=d.joinText}
+function sendMsg(e){e.preventDefault();let s=`Habari, naomba maelezo kuhusu FREEMASON AFRICA.%0AJina: ${encodeURIComponent(name.value)}%0ANchi: ${encodeURIComponent(country.value)}%0Mawasiliano: ${encodeURIComponent(contact.value)}%0AUjumbe: ${encodeURIComponent(message.value)}`;window.open('https://wa.me/?text='+s,'_blank')}
+</script></body></html>
